@@ -4,9 +4,15 @@ feed_urls:
   - https://bananasl.com/index.xml
   - https://forgottencocktails.com/index.xml
   - https://adventuresinoss.com/index.xml
-
+# Authors
+feed_authors:
+  'Tarus Blog': 'Tarus'
 # Max number of items to display
 num_items: 20
+# Max items per blog
+num_blog_items: 20
+# Max age in weeks
+max_weeks: 156
 # Name of the output file
 output_file: index.md
 # Title of the index.md page to be created
